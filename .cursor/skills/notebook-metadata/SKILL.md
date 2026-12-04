@@ -38,8 +38,10 @@ Every `.ipynb` file must have these top-level keys:
 Run the project script:
 
 ```bash
-python scripts/check_notebook_metadata.py [path]
+python3 scripts/check_notebook_metadata.py [path]
 ```
+
+On Windows, use `python` instead of `python3`.
 
 Omit path to check current directory recursively. Pre-commit runs this automatically on staged `.ipynb` files.
 

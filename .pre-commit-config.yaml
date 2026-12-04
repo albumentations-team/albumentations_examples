@@ -16,7 +16,7 @@ repos:
       - id: check-notebook-metadata
         name: check notebook metadata and nbformat
         entry: python scripts/check_notebook_metadata.py
-        language: system
+        language: python
         files: \.ipynb$
   - repo: https://github.com/ayasyrev/nbmetaclean
     rev: 0.1.4
