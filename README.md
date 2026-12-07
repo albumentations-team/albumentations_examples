@@ -4,7 +4,7 @@ If you found errors in the notebooks, please create:
 
 1. Pull request with the fix
 or
-2. Submit an issue to the [main repository of Albumentations](https://github.com/albumentations-team/albumentations/issues)
+2. Submit an issue to the [AlbumentationsX repository](https://github.com/albumentations-team/AlbumentationsX/issues)
 
 - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/albumentations-team/albumentations_examples/blob/main/notebooks/example.ipynb) [example.ipynb](notebooks/example.ipynb). Defining a simple augmentation pipeline for image augmentation.
 - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/albumentations-team/albumentations_examples/blob/main/notebooks/example_bboxes.ipynb) [example_bboxes.ipynb](notebooks/example_bboxes.ipynb). Using Albumentations to augment bounding boxes for object detection tasks.
