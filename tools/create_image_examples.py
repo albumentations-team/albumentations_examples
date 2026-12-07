@@ -5,12 +5,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 
-READTHEDOCS_TEMPLATE_ALBU = (
-    "[{name}](https://albumentations.readthedocs.io/en/latest/api/augmentations.html#albumentations"
-)
-READTHEDOCS_TEMPLATE_IMGAUG = "[{name}](https://albumentations.readthedocs.io/en/latest/api/imgaug.html#albumentations"
-TRANSFORM_NAME_WITH_LINK_TEMPLATE = READTHEDOCS_TEMPLATE_ALBU + ".augmentations.transforms.{name})"
-IMGAUG_TRANSFORM_NAME_WITH_LINK_TEMPLATE = READTHEDOCS_TEMPLATE_IMGAUG + ".imgaug.transforms.{name})"
+TRANSFORM_URL_TEMPLATE = "https://albumentations.ai/explore/transform/{name}/"
 
 
 def load_rgb_image(path):
@@ -79,13 +74,7 @@ def apply_transform(
 
 def create_docs_text(cls, args):
     name = cls.__name__
-    module = cls.__module__
-
-    docs_link = None
-    if module == "albumentations.augmentations.transforms":
-        docs_link = TRANSFORM_NAME_WITH_LINK_TEMPLATE.format(name=name)
-    elif cls.__module__ == "albumentations.imgaug.transforms":
-        docs_link = IMGAUG_TRANSFORM_NAME_WITH_LINK_TEMPLATE.format(name=name)
+    docs_link = TRANSFORM_URL_TEMPLATE.format(name=name)
 
     text = f"[{name}]({docs_link})\n" + "-" * len(name) + "\n\n"
 
